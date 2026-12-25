@@ -38,3 +38,9 @@ pip install -r requirements.txt
 ```
 
 ---
+
+### Execution Workflow
+1. agent.py file
+2. tools.py 
+3. database.py
+4. raw.py 
